@@ -1,11 +1,13 @@
-﻿namespace AOC26;
+﻿using AOC26.Days;
+
+namespace AOC26;
 
 internal abstract class Program
 {
     static void Main(string[] args)
     {
-        List<IDays> days = [new DayOne()];
-
+        List<IDays> days = [new DayOne(), new DayTwo()];
+        
         for (int i = 0; i < days.Count; i++)
         {
             Console.WriteLine($"DAY {i + 1}");

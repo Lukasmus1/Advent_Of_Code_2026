@@ -1,10 +1,10 @@
-namespace AOC26;
+namespace AOC26.Days;
 
 public class DayOne : IDays
 {
     private List<string> GetInput()
     {
-        return File.ReadAllLines("input1.txt").ToList();
+        return File.ReadAllLines("Inputs/input1.txt").ToList();
     }
 
     private Dictionary<string, int> GetAmounts()
