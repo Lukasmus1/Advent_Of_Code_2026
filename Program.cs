@@ -6,7 +6,7 @@ internal abstract class Program
 {
     static void Main(string[] args)
     {
-        List<IDays> days = [new DayOne(), new DayTwo()];
+        List<IDays> days = [new DayOne(), new DayTwo(), new DayThree()];
         
         for (int i = 0; i < days.Count; i++)
         {
