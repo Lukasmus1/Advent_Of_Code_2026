@@ -12,6 +12,7 @@
       <Content Include="bin\Debug\net11.0\Inputs\input1.txt" />
       <Content Include="bin\Debug\net11.0\Inputs\input2.txt" />
       <Content Include="bin\Debug\net11.0\Inputs\input3.txt" />
+      <Content Include="bin\Debug\net11.0\Inputs\input4.txt" />
     </ItemGroup>
 
 </Project>
