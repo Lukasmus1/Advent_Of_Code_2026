@@ -1,4 +1,4 @@
-namespace AOC26;
+namespace AOC26.Days;
 
 public interface IDays
 {
